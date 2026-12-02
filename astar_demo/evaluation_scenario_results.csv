@@ -1,0 +1,7 @@
+trial,method,completed,total,completion_rate,total_distance,average_distance_per_completed_mission,average_decision_time,fallback_count,fallback_rate
+1,RULE-BASED,5,5,100.0,108,21.6,1.2959993910044432e-05,0,0.0
+1,AGENTIC,5,5,100.0,81,16.2,5.014998120005475,1,20.0
+2,RULE-BASED,5,5,100.0,108,21.6,9.599991608411074e-06,0,0.0
+2,AGENTIC,5,5,100.0,88,17.6,4.239814859995386,2,40.0
+3,RULE-BASED,5,5,100.0,108,21.6,9.840005077421665e-06,0,0.0
+3,AGENTIC,5,5,100.0,81,16.2,9.197552080004243,1,20.0

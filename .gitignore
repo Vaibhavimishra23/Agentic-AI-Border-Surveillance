@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.log
+.DS_Store
+
+astar_demo_backup/
+astar_demo/runs/
+astar_demo/runs/
+*_backup.py
+*_backup.csv
+backup_*.py
